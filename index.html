@@ -97,12 +97,28 @@
     .hero-sub { font-size: 1.06rem; color: var(--muted); font-weight: 300; margin: 0 auto 32px; max-width: 600px; }
     .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
-    /* Advisor */
+    /* Team & Advisor */
     .advisor-card {
-      max-width: 720px; margin: 0 auto;
-      background: var(--navy); color: #FFF; border-radius: 16px; padding: 40px;
+      background: var(--navy); color: #FFF; border-radius: 16px; padding: 36px 40px;
       display: flex; flex-direction: column; justify-content: space-between;
+      margin-bottom: 24px;
     }
+    .ops-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .ops-card {
+      background: var(--bg-ivory); border: 1px solid var(--border); border-radius: 14px;
+      padding: 24px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .ops-head { display: flex; align-items: center; gap: 14px; }
+    .ops-monogram {
+      width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      font-family: var(--serif); font-size: 1.05rem; font-weight: 700; color: var(--navy); background: #FFF;
+    }
+    .ops-card h4 { font-family: var(--serif); font-size: 1.25rem; color: var(--navy); line-height: 1.2; }
+    .ops-role { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); font-weight: 600; }
+    .ops-desc { font-size: 0.86rem; color: var(--muted); font-weight: 300; }
     .advisor-top { display: flex; align-items: center; gap: 20px; margin-bottom: 20px; }
     .monogram {
       width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid var(--gold);
@@ -176,7 +192,7 @@
     .disclaimer { font-size: 0.76rem; color: rgba(255,255,255,0.5); border-top: 1px solid rgba(255,255,255,0.1); padding-top: 14px; }
 
     @media (max-width: 920px) {
-      .courses-grid, .tuition-wrap { grid-template-columns: 1fr; }
+      .courses-grid, .tuition-wrap, .ops-grid { grid-template-columns: 1fr; }
       nav ul {
         display: none; position: absolute; top: 70px; left: 0; right: 0;
         background: var(--bg-ivory); flex-direction: column; padding: 20px; border-bottom: 1px solid var(--border);
@@ -200,8 +216,8 @@
       <nav>
         <button class="mobile-btn" aria-label="Menu" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</button>
         <ul>
-          <li><a href="#co-van">Cố vấn chuyên môn</a></li>
-          <li><a href="#mon-hoc">Môn học mẫu</a></li>
+          <li><a href="#nhan-su">Đội ngũ nhân sự</a></li>
+          <li><a href="#mon-hoc">Môn học</a></li>
           <li><a href="#hoc-phi">Học phí &amp; Học bổng</a></li>
           <li><a href="#zalo" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.84rem;">Nhóm Zalo</a></li>
         </ul>
@@ -224,12 +240,12 @@
     </div>
   </section>
 
-  <!-- Advisor -->
-  <section id="co-van" class="bg-white">
+  <!-- Team & Advisor -->
+  <section id="nhan-su" class="bg-white">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Bảo trợ Học thuật</span>
-        <h2>Cố vấn Chuyên môn Cao cấp</h2>
+        <span class="eyebrow">Tổ chức &amp; Chuyên môn</span>
+        <h2>Đội ngũ Nhân sự</h2>
       </div>
 
       <div class="advisor-card">
@@ -253,6 +269,41 @@
           <span class="tag">Kỹ thuật Lâm sàng</span>
           <span class="tag">Kỹ thuật Tham vấn</span>
         </div>
+      </div>
+
+      <div class="ops-grid">
+        <article class="ops-card">
+          <div class="ops-head">
+            <div class="ops-monogram">NA</div>
+            <div>
+              <h4>Nguyễn Văn A</h4>
+              <span class="ops-role">Co-Founder</span>
+            </div>
+          </div>
+          <p class="ops-desc">Phụ trách chiến lược tổ chức, và vận hành dự án.</p>
+        </article>
+
+        <article class="ops-card">
+          <div class="ops-head">
+            <div class="ops-monogram">LB</div>
+            <div>
+              <h4>Lê Thị B</h4>
+              <span class="ops-role">Trưởng ban Tuyển sinh</span>
+            </div>
+          </div>
+          <p class="ops-desc">Tiếp nhận đăng ký và điều phối quỹ học bổng.</p>
+        </article>
+
+        <article class="ops-card">
+          <div class="ops-head">
+            <div class="ops-monogram">TC</div>
+            <div>
+              <h4>Trần Văn C</h4>
+              <span class="ops-role">Trưởng ban Học vụ</span>
+            </div>
+          </div>
+          <p class="ops-desc">Phụ trách lớp học, chuẩn bị cho các buổi học.</p>
+        </article>
       </div>
     </div>
   </section>
